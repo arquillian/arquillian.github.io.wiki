@@ -6,7 +6,6 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 * Check http://community.jboss.org/wiki/ArquillianProjectTODO for tasks still needed to be done
 * Make use of .awestruct_ignore to ignore files/directories
 * Toggle code snippets like on dartlang.org
-* Change navigation link order to: Invasion | Features | Guides | Blog | Community | Code
 * Callouts for code sample in slideshow:
   * #3 Makes the business component available to the test case
   * #4 Declares a test assertion to validates an operation of the component 
