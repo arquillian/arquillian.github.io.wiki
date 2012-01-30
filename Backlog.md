@@ -94,6 +94,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## Nice to have
 
+* make contributor list easier to find
 * auto select language based on accepts lang headers (override if they want specific language)
 * images in guides render and code snippets highlight in github file preview
 * use addthis buttons on guides instead of separate buttons
