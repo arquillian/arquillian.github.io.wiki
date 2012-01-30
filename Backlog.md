@@ -29,7 +29,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 * link Invasion Team images to github, jboss community, twitter, etc (bigger pictures?)
   * see contributions page
 * probably need to redo the screenshots on community page
-* l&f of module pages (versions & version matrix, contributor grid) (partially done)
+* L&F of module pages (versions & version matrix, contributor grid) (partially done)
   * show GAV stanza on module pages
 * link to FAQ? (other than in guides index, footer?)
 * download & maven coordinates (perhaps on module pages)
