@@ -2,6 +2,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## TODO - General
 
+* Report bug with diacritics in RedCloth java
 * Support translated bookend content for guides (share the knowledge section, toc header)
 * Check http://community.jboss.org/wiki/ArquillianProjectTODO for tasks still needed to be done
 * Make use of .awestruct_ignore to ignore files/directories
@@ -42,7 +43,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 ## TODO - Content
 
 * README
-  * document a commit policy for tutorials
+  * document that native ruby must be used for proper rendering of translations
   * document how to manage cache when building site
 * Blog
   * blog for 1.0 release
