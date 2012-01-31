@@ -53,13 +53,6 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
   * latest JIRA issues added/fixed/updated (stream is done, could still use work)
   * latest commits
   * ohloh "I Use This" badge
-* Guides
-  * eclipse-only example in guides
-  * dependency resolver!!!
-  * how to run showcase examples
-  * use container adapter standalone 
-  * how to build Arquillian (perhaps this is the contribute page?)
-  * tell the launched process to wait for the debugger so you can use the Connect to remote server feature JBoss Tools team made?
 * fill in page descriptions so that the pages show properly in search and Google+
   * check info pages
   * blog home and entries
@@ -96,6 +89,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 ## Nice to have
 
 * make contributor list easier to find
+* display data about arquillian from stackoverflow (perhaps contributors with voted up answers)
 * auto select language based on accepts lang headers (override if they want specific language)
 * images in guides render and code snippets highlight in github file preview
 * use addthis buttons on guides instead of separate buttons
