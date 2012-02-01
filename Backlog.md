@@ -39,6 +39,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 * add "Release Date" as part of "Latest Release"
 * tutorial versions? (best to do it by major arquillian release)
 * do git reflog surgery on guides to changelog looks pretty
+* license for website? (creative commons?)
 
 ## TODO - Content
 
