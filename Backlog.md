@@ -2,8 +2,9 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## TODO - General
 
-* Report bug with diacritics in RedCloth java
-  * Document fix in README
+* rename arquillian_model.rb to identities.rb
+* Report bug with diacritics in RedCloth java (if fixed, also report whitespace bug)
+  * Check if library upgrade resolves issue
 * Marvel font does not have certain characters used in the Polish character set (ą ę ć ż ź ł ń ś)
 * Support translated bookend content for guides (share the knowledge section, toc header)
 * Check http://community.jboss.org/wiki/ArquillianProjectTODO for tasks still needed to be done
