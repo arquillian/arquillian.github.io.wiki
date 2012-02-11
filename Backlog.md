@@ -63,6 +63,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
   * module pages
 
 ## TODO - Design
+
 * header section on home page so that page can be white (linear gradient isn't working on mobile)
 * font colors in general, colors of callouts in guide
 * callouts for code in home page slider
@@ -127,6 +128,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## Phase II
 
+* "accomplishments" like https://code.launchpad.net/~jonobacon/ubuntuaccomplishments/trophyinfo
 * modal dialog for person bio
 * use menu button (like on guides) for modules
 * html 5 tags (need to switch from hpricot to nokigiri)
