@@ -14,6 +14,8 @@ A list of tutorials to be written or translated. If you want to help out:
 * How to run showcase examples
 * Use a container adapter standalone
 * How to build Arquillian (perhaps this is the contribute page?)
+* JPA Testing Revisited (Persistence Extension)
+* Fault / Runtime injection testing (Byteman Extension)
 
 ## Tutorial Enhancements
 
