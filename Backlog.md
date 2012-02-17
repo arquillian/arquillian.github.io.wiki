@@ -54,6 +54,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
   * finish porting blogs
 * Code
   * contribute guide (port https://community.jboss.org/wiki/ArquillianDevelopmentAndContribution and draw from http://seamframework.org/Seam3/Contribute)
+  * Module Lead HandBook/Guide (a little overview/tips to 'added responsibilities', how to 'behave', how to encourage contributions, where to find things, how to deal with pull requests (jira, rebase) etc )
   * latest JIRA issues added/fixed/updated (stream is done, could still use work)
   * latest commits
   * ohloh "I Use This" badge
