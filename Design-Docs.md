@@ -17,7 +17,7 @@ This page lays out some in-progress brainstorming for getting the module pages c
 
 https://gist.github.com/1562684
 
-In short what it does;
+In short what it does:
 
 * Runtime rewrite OpenStruct class to register Parent/Child relations of added Objects
 * Runtime extend Objects stored in OpenStruct based on mapping to add behavior
