@@ -2,7 +2,6 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## TODO - General
 
-* Issue summary not escaping html entities properly in release blog entries (e.g., quotes)
 * Report bug with diacritics in RedCloth java (if fixed, also report whitespace bug)
   * Check if library upgrade resolves issue
 * Marvel font does not have certain characters used in the Polish character set (ą ę ć ż ź ł ń ś)
