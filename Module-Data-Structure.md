@@ -330,3 +330,55 @@ puts "#{ext.name} led by #{ext.lead}"
 puts "Lastest release #{ext.releases[0].version}"
 puts "Compiled against #{ext.releases[0].compiledeps[0].name} #{ext.releases[0].compiledeps[0].version}"
 ```
+
+Below are some scripts to mine this data from the git repositories.
+
+Mine module lead:
+
+```ruby
+require 'rubygems'
+require 'git'
+require 'rexml/document'
+
+lead = 'Aslak Knutsen'
+g = Git.open('arquillian-extension-drone')
+g.gtree('HEAD').children.each do |entry|
+  if entry[0].eql? 'pom.xml'
+    pom = REXML::Document.new(g.object(entry[1]).contents)
+    pom.elements.each('project/developers/developer') do |dev|
+      if !dev.elements['roles'].elements.find { |role| role.name.eql? 'role' and role.text =~ / Lead/ }.nil?
+        lead = dev.elements['name'].text
+        break
+      end
+    end
+  end
+end
+puts lead
+```
+
+Mine enrichers by container:
+
+```ruby
+require 'rubygems'
+require 'git'
+require 'rexml/document'
+
+g = Git.open('arquillian-container-wls')
+g.gtree('HEAD').children.each do |l1|
+  if l1[0] =~ /-(remote|managed|embedded)/
+    puts l1[0]
+    g.gtree(l1[1]).children.each do |l2|
+      enrichers = []
+      if l2[0].eql? 'pom.xml'
+        pom = REXML::Document.new(g.object(l2[1]).contents)
+        pom.each_element('project/dependencies/dependency') do |dep| 
+          if dep.elements['groupId'].text.eql? 'org.jboss.arquillian.testenricher'
+            enrichers << dep.elements['artifactId'].text.sub(/^arquillian-testenricher-/, '')
+          end
+        end
+        puts enrichers.join(', ')
+      end
+    end
+  end
+end
+```
