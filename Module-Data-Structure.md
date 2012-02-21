@@ -167,12 +167,21 @@ extension_drone:
       - version: 1.0.0.CR2
         released: 2011-08-30
         license: ASLv2
+        compiledeps:
+          - name: Arquillian Core
+            version: 1.0.0.CR4
       - version: 1.0.0.CR1
         released: 2011-06-29
         license: ASLv2
+        compiledeps:
+          - name: Arquillian Core
+            version: 1.0.0.CR1
       - version: 1.0.0.Alpha5
         released: 2011-03-17
         license: ASLv2
+        compiledeps:
+          - name: Arquillian Core
+            version: 1.0.0.Alpha5
     bom: org.jboss.arquillian.extension:arquillian-drone-bom:1.0.0.CR3
     artifacts:
       - variant: impl
