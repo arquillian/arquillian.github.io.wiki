@@ -48,10 +48,13 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 * README
   * document that native ruby must be used for proper rendering of translations
-  * document how to manage cache when building site
+  * document how to manage cache when building site (partially addressed via _bin/regenerate.sh
 * Blog
   * blog for 1.0 release
-  * finish porting blogs
+  * blog for RockStar award
+  * finish porting blogs from community.jboss.org
+* Guide (tweaks)
+  * document use of defaultProtocol better (probably in rinse and repeat)
 * Code
   * contribute guide (port https://community.jboss.org/wiki/ArquillianDevelopmentAndContribution and draw from http://seamframework.org/Seam3/Contribute)
   * Module Lead HandBook/Guide (a little overview/tips to 'added responsibilities', how to 'behave', how to encourage contributions, where to find things, how to deal with pull requests (jira, rebase) etc )
