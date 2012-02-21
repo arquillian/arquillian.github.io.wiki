@@ -95,7 +95,9 @@ container_wls_12_1_remote:
       - version: 1.0.0.Alpha1
         released: 2011-11-02
         license: ASLv2
-        core: 1.0.0.CR5
+        compiledeps:
+          - name: Arquillian Core
+            version: 1.0.0.CR5
     container:
         style: remote
         family: WebLogic
