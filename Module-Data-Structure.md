@@ -99,7 +99,7 @@ container_wls_12_1_remote:
           - name: Arquillian Core
             version: 1.0.0.CR5
     container:
-        style: remote
+        management: remote
         family: WebLogic
         protocol: servlet
         enrichers:
