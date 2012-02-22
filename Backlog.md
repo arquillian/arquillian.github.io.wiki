@@ -45,6 +45,8 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## TODO - Content
 
+* Home
+  * mention "open source" in tagline?
 * README
   * document that native ruby must be used for proper rendering of translations
   * document how to manage cache when building site (partially addressed via _bin/regenerate.sh
