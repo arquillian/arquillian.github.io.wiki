@@ -101,6 +101,7 @@ container_wls_12_1_remote:
     container:
         management: remote
         family: WebLogic
+        version: 12.1
         protocol: servlet
         enrichers:
           - type: cdi
