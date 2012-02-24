@@ -3,8 +3,6 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 ## TODO - General
 
 * Add ohloh "I use this" badge: %script{:type=>'text/javascript', :src=>'http://www.ohloh.net/p/480465/widgets/project_users.js'}
-* Report bug with diacritics in RedCloth java (if fixed, also report whitespace bug)
-  * Check if library upgrade resolves issue
 * Marvel font does not have certain characters used in the Polish character set (ą ę ć ż ź ł ń ś)
 * Support translated bookend content for guides (share the knowledge section, toc header)
 * Check http://community.jboss.org/wiki/ArquillianProjectTODO for tasks still needed to be done
