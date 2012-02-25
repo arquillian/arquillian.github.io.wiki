@@ -1,5 +1,7 @@
 Release [comp] [version]
 
+Current manual process consist of:
+
 Jira:
 
 * find smallest [comp]_x.x.x.next version in Jira
@@ -10,5 +12,13 @@ Jira:
 
 Maven:
 
-* find current version x.x.x.Final-SNAPSHOT
-* run maven release .....
+* find current dev version x.x.x.Final-SNAPSHOT
+* run maven release:prepare release:perform -DdevelopmentVersion=x.x.x-Final.SNAPSHOT -DreleaseVersion=[version] -DscmCommentPrefix=[JIRA_ISSUE]
+
+(can we avoid nexus staging repos ?)
+
+Jira:
+
+* close all issues on [comp]_[version]
+* mark [comp]_[version] version as Released
+
