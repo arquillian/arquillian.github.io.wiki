@@ -122,6 +122,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## Considering
 
+* Use "Lemma":http://4thline.org/projects/lemma/manual/lemma-manual.html to parse Java source and get configuration properties
 * Guide page title should use prefix "Arquillian Guides | " to key search engines
 * may want to set identity.lanryd.url when fetching speakers in lanyrd.rb
 * could do div(filename). %src/test/java/MyTest.java%
