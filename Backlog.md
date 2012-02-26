@@ -97,6 +97,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## Nice to have
 
+* use layout for pages that use jquery template (keep javascript includes DRY)
 * make contributor list easier to find
 * display data about arquillian from stackoverflow (perhaps contributors with voted up answers)
 * auto select language based on accepts lang headers (override if they want specific language)
