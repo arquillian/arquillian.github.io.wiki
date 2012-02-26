@@ -132,6 +132,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## Phase II
 
+* charts using a js charting library
 * "accomplishments" like https://code.launchpad.net/~jonobacon/ubuntuaccomplishments/trophyinfo
 * modal dialog for person bio
 * use menu button (like on guides) for modules
