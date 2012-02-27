@@ -2,6 +2,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## TODO - General
 
+* Upgrade to jQuery 1.7.1 (breaks things when I tried it)
 * Add ohloh "I use this" badge: %script{:type=>'text/javascript', :src=>'http://www.ohloh.net/p/480465/widgets/project_users.js'}
 * Marvel font does not have certain characters used in the Polish character set (ą ę ć ż ź ł ń ś)
 * Support translated bookend content for guides (share the knowledge section, toc header)
@@ -78,7 +79,6 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 * smooth scroll (click on toc entry in sidebar) not working in zh_cn translation
 * date style once merge in design branch
 * jGFeed is destroying the year of the published date 
-* jquery-jgfeed and jquery-tmpl defined in javascripts prolog (or at least consistent)
 * make slides responsive to window resize (calculate width of slide when transitioning)
   * currently a bit hacked up
 * rename guides #section div to something more appropriate (perhaps use #content-header)
@@ -97,7 +97,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## Nice to have
 
-* use layout for pages that use jquery template (keep javascript includes DRY)
+* use layout for pages that use jsrender templates (keep javascript includes DRY)
 * make contributor list easier to find
 * display data about arquillian from stackoverflow (perhaps contributors with voted up answers)
 * auto select language based on accepts lang headers (override if they want specific language)
@@ -145,7 +145,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
   * list of contributors
   * maven coordinates/link
 * add best practices and tips to awestruct.org
-  * jsonp, jquery-template, jGFeed
+  * jsonp, jsrender, jGFeed
 * responsive layout (based on susy)
   * support for mobile and tablet screens
 * write guides for the website that end up as tools project examples
