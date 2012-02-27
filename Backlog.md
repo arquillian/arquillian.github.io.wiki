@@ -123,6 +123,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## Considering
 
+* Consider using rbst to run rst2html rather than low-level stdin/stdout: https://github.com/alphabetum/rbst
 * Pull down gist contents and embedded into page: https://gist.github.com/1027674
 * Use Lemma to parse Java source and get configuration properties: http://4thline.org/projects/lemma/manual/lemma-manual.html
 * Guide page title should use prefix "Arquillian Guides | " to key search engines
