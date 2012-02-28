@@ -97,6 +97,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## Nice to have
 
+* icons on pages for containers, testrunners and extensions
 * use layout for pages that use jsrender templates (keep javascript includes DRY)
 * make contributor list easier to find
 * display data about arquillian from stackoverflow (perhaps contributors with voted up answers)
