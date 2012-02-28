@@ -94,6 +94,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 * why can't use "API" in guide header (because of RedCloth caps?)
 * code index page is reflowing when ohloh gadget shows up
 * #category-header or #category rather than #content-header?
+* consider renaming arquillian.github.com to arquillian-website and use the gh-pages branch for publishing
 
 ## Nice to have
 
