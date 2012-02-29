@@ -25,3 +25,8 @@ If the build on the other hand fail, we have a clear indication that 'something'
 * build example code
     * if ok, push changes to github and open a pull request for the changes made
     * if error, open a jira for updating the source / guides
+
+
+Toughts
+--------
+* we could possible ignore the pom file of the example source and use JBossForge + Arquillian plugin to regenerate it, with the assumption that the Forge Arquillian Plugin will know how to correctly setup the new Arquillian version correctly?
