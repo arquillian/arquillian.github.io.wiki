@@ -5,12 +5,12 @@ GitHub -> Hubot -> Jenkins
     * WebHook -> Hubot /github/pullrequest
         * scan comments for @ike commands
 ```
-// create a JIRA issue for pull request if missing
+// create a JIRA issue for pull request if missing from pull request
 @ike jira create {
   subject: "Should be able to do bla bla",
   body: "When something something",
   version: "1.0.0.next",
-  component: "Extension - Seam2"
+  component: "Extension - Seam2" (default given based on repository)
 }
 @ike response: Created jira issue ARQ-513 (URL)
 
@@ -22,7 +22,7 @@ GitHub -> Hubot -> Jenkins
 // create a build job for the branch, rebase 
 // (, squash into one commit with message if message defined)
 @ike push {
-   squash: "ARQ-513 Add support for bla bla"
+   message: "ARQ-513 Add support for bla bla"
 }
 @ike response:
   "Build started, jenkins_job_url"
