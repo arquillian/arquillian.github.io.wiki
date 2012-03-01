@@ -3,7 +3,7 @@ GitHub -> Hubot -> Jenkins
 
 * GitHub -> On PullRequest (Opened/Changed/Comment)
     * WebHook -> Hubot /github/pullrequest
-        * scan comments for @ike commands, verify command issues has push request to given repo(admins, module lead)
+        * scan comments for @ike commands, verify command issuer has push request to given repo(admins, module lead)
 ```
 // create a JIRA issue for pull request if missing from pull request
 @ike jira create {
