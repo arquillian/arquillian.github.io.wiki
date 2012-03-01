@@ -4,7 +4,7 @@ This page documents the change we would like to see in Awestruct.
 +
 NOTE: This is needed by the guides extension to create and link the TOC
 +
-TIP: This can be accomplished by using the Object#extend(Module), where Module has method of same name, calls super
+TIP: This can be accomplished by using the Object#extend(module), where Module has method of same name, calls super
 +
 * Don't require empty front matter (two consecutive --- lines) in content (layout could be provided by extension)
 * move content() method in *able.rb to parent
