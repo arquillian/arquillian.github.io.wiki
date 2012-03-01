@@ -1,8 +1,8 @@
 This page documents the change we would like to see in Awestruct.
 
 * Support transformers for content, which would allow transformers to prepare data for layout template +
-  (This is needed by the guides extension to create and link the TOC)
-    * This can be accomplished by using the Object#extend(Module), where Module has method of same name, calls super
+  (This is needed by the guides extension to create and link the TOC) +
+  (This can be accomplished by using the Object#extend(Module), where Module has method of same name, calls super)
 * Don't require empty front matter (two consecutive --- lines) in content (layout could be provided by extension)
 * move content() method in *able.rb to parent
 * support :asciidoc blocks in haml
