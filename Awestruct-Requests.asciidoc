@@ -18,4 +18,4 @@ TIP: This can be accomplished by using the Object#extend(module), where Module h
 * blog index & home page does not refresh after writing new blog entry (need to touch files)
 * don't try to generate page ending in ~ (solved by changing vim backupdir or adding the line *~ to .awestruct_ignore) - perhaps include .awestruct_ignore in generated site?
 * support specifying required gems for site and downloading them automatically on first run (or through a command)
-
+* awestruct --init should put site title and description in site.yml and reference in layout
