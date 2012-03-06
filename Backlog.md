@@ -98,6 +98,7 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## Nice to have
 
+* use https://github.com/pengwynn/octokit for interacting w/ Github REST API
 * icons on pages for containers, testrunners and extensions
 * use layout for pages that use jsrender templates (keep javascript includes DRY)
 * make contributor list easier to find
