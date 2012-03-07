@@ -2,6 +2,8 @@ Below is a list of sites to reference for ideas and inspiration.
 
 == Design & Layout
 
+* http://twitter.github.com/bootstrap/[Twitter Bootstrap]
+* http://fortawesome.github.com/Font-Awesome/[Font Awesome]
 * sproutcore.com
 * opensuse.org
 * cappuccino.org (home page)
