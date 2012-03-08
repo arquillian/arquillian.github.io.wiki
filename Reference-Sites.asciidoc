@@ -15,6 +15,10 @@ Below is a list of sites to reference for ideas and inspiration.
 * http://docs.sqlalchemy.org/en/latest/orm/tutorial.html[SQL Alchemy Tutorial] (Sphinx)
 * http://guides.rubyonrails.org[Rails Guides] (Textile)
 
+== Charts
+
+* http://www.runemadsen.com/blog/codeconf-visualizations
+
 == Breadcrumbs
 
-* https://apps.ubuntu.com/cat/department/oneiric/18/
+* https://apps.ubuntu.com/cat/department/oneiric/18/ (similar to Twitter Bootstrap button groups)
