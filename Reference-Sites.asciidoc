@@ -9,6 +9,7 @@ Below is a list of sites to reference for ideas and inspiration.
 * cappuccino.org (home page)
 * browserstack.com (features page)
 * cloud.oracle.com (home page)
+* phantomjs (home page)
 
 == Guides
 
