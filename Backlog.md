@@ -2,43 +2,34 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## TODO - General
 
-* Upgrade to jQuery 1.7.1 (breaks things when I tried it)
-* Add ohloh "I use this" badge: %script{:type=>'text/javascript', :src=>'http://www.ohloh.net/p/480465/widgets/project_users.js'}
+* upgrade to jQuery 1.7.1 (breaks things when I tried it)
+* add ohloh "I use this" badge: %script{:type=>'text/javascript', :src=>'http://www.ohloh.net/p/480465/widgets/project_users.js'}
 * Marvel font does not have certain characters used in the Polish character set (ą ę ć ż ź ł ń ś)
-* Support translated bookend content for guides (share the knowledge section, toc header)
-* Check http://community.jboss.org/wiki/ArquillianProjectTODO for tasks still needed to be done
-* Make use of .awestruct_ignore to ignore files/directories
-* Toggle code snippets like on dartlang.org
-* Callouts for code sample in slideshow:
+* support translated bookend content for guides (share the knowledge section, toc header)
+* check http://community.jboss.org/wiki/ArquillianProjectTODO for tasks still needed to be done
+* toggle code snippets like on dartlang.org
+* callouts for code sample in slideshow:
   * #3 Makes the business component available to the test case
-  * #4 Declares a test assertion to validates an operation of the component 
-* Check links on the feature tour page to make sure they are spot on
-* Get descriptions correct in github repos
+  * #4 Declares a test assertion to validate an operation of the component 
+* check links on the feature tour page to make sure they are spot on
 * guide groups needs to be a site property (hash or array)
 * document the features of the arquillian website (for focus group and to as reference for others)
-* iron out which module pages to enable for launch
 * make sure it's easy to figure out how to find the forum (explain that there is no mailinglist atm)
-* update git repo before generation (perhaps a flag?)
 * link checker (wget --spider --force-html -r http://localhost:4242/index.html > report.txt 2>&1)
-* avatar on blog entry
-* make sure homepage loads fast (consult yslow rules)
+* add user avatar to blog entry (see http://blog.sproutcore.com)
+* get in touch, stay informed (twitter, google+ and forums) in footer
+  * add share buttons in footer (facebook, google+, etc) (see http://dandypixels.com/sharecount/#howto) (Follow Us: t f or Like Us: Like +1)
 * how to use IRC chat page from sfwk.org/Seam3/Chat content
 * last published date for website (footer or header)
 * unify team and contributors name/position stying
 * use identity.bio to pull bios for team and contributors pages
-* add links to guide authors (authors should be username rather than name)
 * style class for feature image in blog
 * make icon for forge command (console frame w/ forge logo)
 * link Invasion Team images to github, jboss community, twitter, etc (bigger pictures?)
   * see contributions page
-* probably need to redo the screenshots on community page
-* L&F of module pages (versions & version matrix, contributor grid) (partially done)
-  * show GAV stanza on module pages
+* probably need to redo the screenshots on community page to bake reflection into image
 * link to FAQ? (other than in guides index, footer?)
-* download & maven coordinates (perhaps on module pages)
 * float module info in release blog to right
-* add share buttons in footer (facebook, google+, etc) (see http://dandypixels.com/sharecount/#howto) (Follow Us: t f or Like Us: Like +1)
-* add "Release Date" as part of "Latest Release"
 * tutorial versions? (best to do it by major arquillian release)
 * do git reflog surgery on guides to changelog looks pretty
 * support hiding the sidebar like on octopress theme: http://alblue.bandlem.com/
