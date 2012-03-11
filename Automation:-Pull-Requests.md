@@ -43,3 +43,12 @@ On PullRequest
 
 * if pullrequest commit messages does not contain a jira issue
     * Ike could respond with a note that a jira is 'required' pr commit
+
+Automated Deprecation
+---------------------
+
+When we automate releases, e.g. monthly, API/SPI stability becomes very important. We need rules for binary compatibility with previous release etc (japi-checker?). Deprecation rules should change from release based to time based. When this should be removed could be automated. When a pullrequest is approved (merged), we can scan the diff/patch for "+ .*@deprecated" and add a 
+JIRA { 
+  title: "Remove API deprecated in XX",
+  duedate: now()+6months
+}
