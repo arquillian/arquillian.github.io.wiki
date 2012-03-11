@@ -1,5 +1,5 @@
 GitHub -> Hubot -> Jenkins
-
+--------------------------
 
 * GitHub -> On PullRequest (Opened/Changed/Comment)
     * WebHook -> Hubot /github/pullrequest
@@ -32,3 +32,14 @@ GitHub -> Hubot -> Jenkins
   "Build failed, jenkins_job_url, please fix issues and try again"
   "Build ok, jenkins_job_url. Request pushed upstream, upstream_commit_url" (close pull request)
 ```
+
+Automated Validation
+--------------------
+
+On PullRequest
+
+* if pullrequest is from a forked *master* branch
+    * Ike could respond with information about topic branches and how to recover from squashed upstream master
+
+* if pullrequest commit messages does not contain a jira issue
+    * Ike could respond with a note that a jira is 'required' pr commit
