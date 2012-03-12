@@ -10,7 +10,7 @@ These are the outstanding tasks in order to go live with the site.
 * merge design branch into develop branch - *Dan/Sarah*
 * make icon for forge command (console frame w/ forge logo) - *Sarah*
 * redo the screenshots on community page to bake reflection into image - *Sarah*
-* make contributor list easier to find, pick where it goes - *Sarah*
+* make contributor list easier to find, decide where it goes - *Sarah*
 * get in touch, stay informed (twitter, google+ and forums) in footer - *Sarah*
 ** add share buttons in footer (twitter, google+, etc)
 * check links on the feature tour page to make sure they are spot on - *Dan/Sarah, next action Dan*
