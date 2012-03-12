@@ -19,7 +19,6 @@ These are the outstanding tasks in order to go live with the site.
 ** fix hard-coded uses of css reflection (might need to just do reflection in gimp)
 * make contributor list easier to find
 
-
 == Content
 
 * Home
