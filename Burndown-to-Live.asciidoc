@@ -3,25 +3,25 @@ These are the outstanding tasks in order to go live with the site.
 == Tasks
 
 * finish styles for guides in design branch - *Sarah*
-* merge design branch into develop branch - *Dan*
-* update or fill in descriptions in module github repositories - *Dan*
-* decide which module pages to enable for launch - *Dan/Aslak*
-* make sure homepage loads fast (consult yslow rules) - *Dan/Sarah*
-* add links to guide authors - *Dan*
-** guide author link should be jboss community or preferred url
 * L&F of module pages (versions & version matrix, contributor grid) (partially done) - *Dan/Sarah*
 ** show GAV stanza on module pages
 ** download & maven coordinates (perhaps on module pages)
 ** add "Release Date" as part of "Latest Release" on module page
-* check links on the feature tour page to make sure they are spot on - *Dan/Sarah*
-* use twitter bootstrap-like buttons for "learn to use" links on features page - *Dan*
+* merge design branch into develop branch - *Dan/Sarah*
+* make icon for forge command (console frame w/ forge logo) - *Sarah*
+* redo the screenshots on community page to bake reflection into image - *Sarah*
+* make contributor list easier to find, pick where it goes - *Sarah*
 * get in touch, stay informed (twitter, google+ and forums) in footer - *Sarah*
 ** add share buttons in footer (twitter, google+, etc)
-* make icon for forge command (console frame w/ forge logo) - *Sarah*
-* probably need to redo the screenshots on community page to bake reflection into image - *Sarah*
-** remove hard-coded uses of css reflection
+* check links on the feature tour page to make sure they are spot on - *Dan/Sarah, next action Dan*
+* make sure homepage loads fast (consult yslow rules) - *Dan/Sarah, next action Sarah*
+* remove hard-coded uses of css reflection on features page - *Dan*
+* update or fill in descriptions in module github repositories - *Dan*
+* decide which module pages to enable for launch - *Dan/Aslak*
+* add links to guide authors - *Dan*
+** guide author link should be jboss community or preferred url
+* use twitter bootstrap-like buttons for "learn to use" links on features page - *Dan*
 * screenshots on community page should be links to what they are a picture of - *Dan*
-* make contributor list easier to find - *Sarah*
 
 == Content
 
