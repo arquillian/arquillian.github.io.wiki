@@ -6,7 +6,6 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 * add ohloh "I use this" badge: %script{:type=>'text/javascript', :src=>'http://www.ohloh.net/p/480465/widgets/project_users.js'}
 * Marvel font does not have certain characters used in the Polish character set (ą ę ć ż ź ł ń ś)
 * support translated bookend content for guides (share the knowledge section, toc header)
-* check http://community.jboss.org/wiki/ArquillianProjectTODO for tasks still needed to be done
 * toggle code snippets like on dartlang.org
 * callouts for code sample in slideshow:
   * #3 Makes the business component available to the test case
