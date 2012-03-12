@@ -28,9 +28,10 @@ These are the outstanding tasks in order to go live with the site.
 ** blog for 1.0 release
 ** blog for RockStar award
 ** finish porting blogs from community.jboss.org
-* fill in page descriptions so that the pages show properly in search and Google+
-** check info pages
-** blog home and entries
-** module pages
+* General
+** fill in page descriptions so that the pages show properly in search and Google+
+*** check info pages
+*** blog home and entries
+*** module pages
 
 
