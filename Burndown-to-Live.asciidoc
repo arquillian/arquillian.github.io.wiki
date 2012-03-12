@@ -11,7 +11,7 @@ These are the outstanding tasks in order to go live with the site.
 ** show GAV stanza on module pages
 ** download & maven coordinates (perhaps on module pages)
 ** add "Release Date" as part of "Latest Release" on module page
-* check links on the feature tour page to make sure they are spot on
+* check links on the feature tour page to make sure they are spot on - *Dan/Sarah*
 * use twitter bootstrap-like buttons for "learn to use" links on features page - *Dan*
 * get in touch, stay informed (twitter, google+ and forums) in footer - *Sarah*
 ** add share buttons in footer (twitter, google+, etc)
