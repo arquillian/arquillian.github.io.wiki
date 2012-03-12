@@ -2,6 +2,8 @@ These are the outstanding tasks in order to go live with the site.
 
 == Tasks
 
+* finish styles for guides in design branch - *Sarah*
+* merge design branch into develop branch - *Dan*
 * update or fill in descriptions in module github repositories - *Dan*
 * decide which module pages to enable for launch - *Dan/Aslak*
 * make sure homepage loads fast (consult yslow rules) - *Dan/Sarah*
