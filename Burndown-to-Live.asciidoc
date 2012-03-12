@@ -13,7 +13,7 @@ These are the outstanding tasks in order to go live with the site.
 ** add "Release Date" as part of "Latest Release" on module page
 * check links on the feature tour page to make sure they are spot on
 * get in touch, stay informed (twitter, google+ and forums) in footer
-** add share buttons in footer (facebook, google+, etc) (see http://dandypixels.com/sharecount/#howto) (Follow Us: t f or Like Us: Like +1)
+** add share buttons in footer (twitter, google+, etc)
 * make icon for forge command (console frame w/ forge logo)
 * probably need to redo the screenshots on community page to bake reflection into image
 ** fix hard-coded uses of css reflection (might need to just do reflection in gimp)
