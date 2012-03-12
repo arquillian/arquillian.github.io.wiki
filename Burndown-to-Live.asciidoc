@@ -2,7 +2,7 @@ These are the outstanding tasks in order to go live with the site.
 
 == Tasks
 
-* get descriptions correct in github repos
+* Update or fill in descriptions in module github repositories
 * decide which module pages to enable for launch
 * make sure homepage loads fast (consult yslow rules)
 * add links to guide authors
