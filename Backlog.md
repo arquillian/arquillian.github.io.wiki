@@ -10,23 +10,18 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 * callouts for code sample in slideshow:
   * #3 Makes the business component available to the test case
   * #4 Declares a test assertion to validate an operation of the component 
-* check links on the feature tour page to make sure they are spot on
-* guide groups needs to be a site property (hash or array)
+* guide group names needs to be a site property (hash or array)
 * document the features of the arquillian website (for focus group and to as reference for others)
 * make sure it's easy to figure out how to find the forum (explain that there is no mailinglist atm)
 * link checker (wget --spider --force-html -r http://localhost:4242/index.html > report.txt 2>&1)
 * add user avatar to blog entry (see http://blog.sproutcore.com)
-* get in touch, stay informed (twitter, google+ and forums) in footer
-  * add share buttons in footer (facebook, google+, etc) (see http://dandypixels.com/sharecount/#howto) (Follow Us: t f or Like Us: Like +1)
 * how to use IRC chat page from sfwk.org/Seam3/Chat content
 * last published date for website (footer or header)
 * unify team and contributors name/position stying
 * use identity.bio to pull bios for team and contributors pages
 * style class for feature image in blog
-* make icon for forge command (console frame w/ forge logo)
 * link Invasion Team images to github, jboss community, twitter, etc (bigger pictures?)
   * see contributions page
-* probably need to redo the screenshots on community page to bake reflection into image
 * link to FAQ? (other than in guides index, footer?)
 * float module info in release blog to right
 * tutorial versions? (best to do it by major arquillian release)
@@ -35,15 +30,9 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## TODO - Content
 
-* Home
-  * mention "open source" in tagline?
 * README
   * document that native ruby must be used for proper rendering of translations
   * document how to manage cache when building site (partially addressed via _bin/regenerate.sh
-* Blog
-  * blog for 1.0 release
-  * blog for RockStar award
-  * finish porting blogs from community.jboss.org
 * Guide (tweaks)
   * document use of defaultProtocol better (probably in rinse and repeat)
 * Code
@@ -52,10 +41,6 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
   * latest JIRA issues added/fixed/updated (stream is done, could still use work)
   * latest commits
   * ohloh "I Use This" badge
-* fill in page descriptions so that the pages show properly in search and Google+
-  * check info pages
-  * blog home and entries
-  * module pages
 
 ## TODO - Design
 
@@ -66,22 +51,20 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 ## To fix
 
 * use "metadata" instead of "authors" for meta of guide; remove hard-coded paddings
-* smooth scroll (click on toc entry in sidebar) not working in zh_cn translation
-* date style once merge in design branch
+* date style (merge pending)
 * jGFeed is destroying the year of the published date 
 * make slides responsive to window resize (calculate width of slide when transitioning)
   * currently a bit hacked up
 * rename guides #section div to something more appropriate (perhaps use #content-header)
 * fix total hack in css of upcoming events on home page
 * cleanup images, make naming consistent (hyphen vs underscore)
-* get rid of "bp" class on body
+* get rid of "bp" class on body (merge pending)
 * find way to remove duplicate markup for blog index and entry
 * remove inline CSS hacks
 * JBoss Community button needs to be better integrated. is it an action?
 * can't get filename block to overlap code block
 * make interwiki syntax more concise, if possible (currently "ARQ-100":issue://ARQ-100)
 * bullets in blockquote not supported by textile, workaround is ugly
-* why can't use "API" in guide header (because of RedCloth caps?)
 * code index page is reflowing when ohloh gadget shows up
 * #category-header or #category rather than #content-header?
 * consider renaming arquillian.github.com to arquillian-website and use the gh-pages branch for publishing
@@ -92,24 +75,21 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 * use https://github.com/pengwynn/octokit for interacting w/ Github REST API
 * icons on pages for containers, testrunners and extensions
 * use layout for pages that use jsrender templates (keep javascript includes DRY)
-* make contributor list easier to find
 * display data about arquillian from stackoverflow (perhaps contributors with voted up answers)
 * auto select language based on accepts lang headers (override if they want specific language)
 * images in guides render and code snippets highlight in github file preview
 * use addthis buttons on guides instead of separate buttons
-* author image on blog
-* guide author link should be jboss community or preferred url
 * feedburner for RSS feed
 * PDF export for guides (w/ download link in upper right hand corner of guide)
 * quote bubble when you fly over Ike that says "Don't mock me."
 * testimonial block on home page (see netty.io)
 * consolidate duplicate reference guide in guides menu and index page
-* add rdoc for extensions (like the lanyrd extension)
-* fix hard-coded uses of css reflection (might need to just do reflection in gimp)
+* add rdoc / tomdoc for extensions (like the lanyrd extension)
 * collapse events from same event on home page event feed
-* guide tag cloud?
+* tag cloud for guides
 * selenium server image in drone tutorial
 * Blog page title should use prefix "Arquillian Blog | "
+* Guide page title should use prefix "Arquillian Guides | " to key search engines
 * latest site updates based on commits to arquillian.github.com front-matter files
 * license page like sproutcore
 * back to top button on footer (see sproutcore or diigo for ideas)
@@ -117,10 +97,8 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## Considering
 
-* Consider using rbst to run rst2html rather than low-level stdin/stdout: https://github.com/alphabetum/rbst
 * Pull down gist contents and embedded into page: https://gist.github.com/1027674
 * Use Lemma to parse Java source and get configuration properties: http://4thline.org/projects/lemma/manual/lemma-manual.html
-* Guide page title should use prefix "Arquillian Guides | " to key search engines
 * may want to set identity.lanryd.url when fetching speakers in lanyrd.rb
 * could do div(filename). %src/test/java/MyTest.java%
 * tabs for features?
