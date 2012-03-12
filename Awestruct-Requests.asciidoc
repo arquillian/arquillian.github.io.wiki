@@ -21,3 +21,4 @@ TIP: This can be accomplished by using the Object#extend(module), where Module h
 * awestruct --init should put site title and description in site.yml and reference in layout
 * Use Tilt to manage templating
 * Support idea of vendor/assets to separate JavaScript libraries, CSS & images from application code
+* Consider using rbst to run rst2html rather than low-level stdin/stdout: https://github.com/alphabetum/rbst
