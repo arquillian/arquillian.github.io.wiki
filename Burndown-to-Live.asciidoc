@@ -2,31 +2,34 @@ These are the outstanding tasks in order to go live with the site.
 
 == Tasks
 
-* Update or fill in descriptions in module github repositories
-* decide which module pages to enable for launch
-* make sure homepage loads fast (consult yslow rules)
-* add links to guide authors
+* update or fill in descriptions in module github repositories - *Dan*
+* decide which module pages to enable for launch - *Dan/Aslak*
+* make sure homepage loads fast (consult yslow rules) - *Dan/Sarah*
+* add links to guide authors - *Dan*
 ** guide author link should be jboss community or preferred url
-* L&F of module pages (versions & version matrix, contributor grid) (partially done)
+* L&F of module pages (versions & version matrix, contributor grid) (partially done) - *Dan/Sarah*
 ** show GAV stanza on module pages
 ** download & maven coordinates (perhaps on module pages)
 ** add "Release Date" as part of "Latest Release" on module page
 * check links on the feature tour page to make sure they are spot on
-* get in touch, stay informed (twitter, google+ and forums) in footer
+* use twitter bootstrap-like buttons for "learn to use" links on features page - *Dan*
+* get in touch, stay informed (twitter, google+ and forums) in footer - *Sarah*
 ** add share buttons in footer (twitter, google+, etc)
-* make icon for forge command (console frame w/ forge logo)
-* probably need to redo the screenshots on community page to bake reflection into image
-** fix hard-coded uses of css reflection (might need to just do reflection in gimp)
-* make contributor list easier to find
+* make icon for forge command (console frame w/ forge logo) - *Sarah*
+* probably need to redo the screenshots on community page to bake reflection into image - *Sarah*
+** remove hard-coded uses of css reflection
+* screenshots on community page should be links to what they are a picture of - *Dan*
+* make contributor list easier to find - *Sarah*
 
 == Content
 
 * Home
 ** mention "open source" in tagline?
+** Arquillian: a revolutionary open source Java testing platform
 * Blog
-** blog for 1.0 release
-** blog for RockStar award
-** finish porting blogs from community.jboss.org
+** blog for 1.0 release - *Dan/Aslak*
+** blog for RockStar award - *Dan*
+** finish porting blogs from community.jboss.org - *Dan*
 * General
 ** fill in page descriptions so that the pages show properly in search and Google+
 *** check info pages
