@@ -1,0 +1,36 @@
+These are the outstanding tasks in order to go live with the site.
+
+== Tasks
+
+* get descriptions correct in github repos
+* decide which module pages to enable for launch
+* make sure homepage loads fast (consult yslow rules)
+* add links to guide authors
+** guide author link should be jboss community or preferred url
+* L&F of module pages (versions & version matrix, contributor grid) (partially done)
+** show GAV stanza on module pages
+** download & maven coordinates (perhaps on module pages)
+** add "Release Date" as part of "Latest Release" on module page
+* check links on the feature tour page to make sure they are spot on
+* get in touch, stay informed (twitter, google+ and forums) in footer
+** add share buttons in footer (facebook, google+, etc) (see http://dandypixels.com/sharecount/#howto) (Follow Us: t f or Like Us: Like +1)
+* make icon for forge command (console frame w/ forge logo)
+* probably need to redo the screenshots on community page to bake reflection into image
+** fix hard-coded uses of css reflection (might need to just do reflection in gimp)
+* make contributor list easier to find
+
+
+== Content
+
+* Home
+** mention "open source" in tagline?
+* Blog
+** blog for 1.0 release
+** blog for RockStar award
+** finish porting blogs from community.jboss.org
+* fill in page descriptions so that the pages show properly in search and Google+
+** check info pages
+** blog home and entries
+** module pages
+
+
