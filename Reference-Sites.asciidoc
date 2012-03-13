@@ -11,6 +11,7 @@ Below is a list of sites to reference for ideas and inspiration.
 * cloud.oracle.com (home page)
 * phantomjs (home page)
 * play.google.com/about/features (use layout for features once we get good images)
+* opalang.org
 
 == Guides
 
