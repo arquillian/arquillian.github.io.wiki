@@ -32,6 +32,7 @@ These are the outstanding tasks in order to go live with the site.
 ** blog for 1.0 release - *Dan/Aslak*
 ** blog for RockStar award - *Dan*
 ** finish porting blogs from community.jboss.org - *Dan*
+*** include: https://community.jboss.org/people/aslak/blog/2012/01/25/arquillian-fall-tour
 * General
 ** fill in page descriptions so that the pages show properly in search and Google+
 *** check info pages
