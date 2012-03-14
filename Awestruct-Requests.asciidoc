@@ -8,7 +8,6 @@ TIP: This can be accomplished by using the Object#extend(module), where Module h
 +
 * Don't require empty front matter (two consecutive --- lines) in content (layout could be provided by extension)
 * move content() method in *able.rb to parent
-* https://github.com/bobmcwhirter/awestruct/pull/83[support :asciidoc blocks in haml]
 * add site config option for setting asciidoc backend (xhtml11 or html5)
 * add more sane way of getting the images directory for the site
 * add support for http://slim-lang.com[slim] as alternate to haml
