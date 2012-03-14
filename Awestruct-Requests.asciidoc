@@ -22,4 +22,4 @@ TIP: This can be accomplished by using the Object#extend(module), where Module h
 * Use Tilt to manage templating
 * Support idea of vendor/assets to separate JavaScript libraries, CSS & images from application code
 * Consider using rbst to run rst2html rather than low-level stdin/stdout: https://github.com/alphabetum/rbst
-* notifier should use -h int:transient:1 and urgency critical
+* notifier should use -h int:transient:1 and urgency critical; only need to be notified of *first* error
