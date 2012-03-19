@@ -24,3 +24,4 @@ TIP: This can be accomplished by using the Object#extend(module), where Module h
 * notifier should use -h int:transient:1 and urgency critical; only need to be notified of *first* error
 * add ext.helper(@helpers) if ext.respond_to?('helper') to pipeline.rb
 * posts extension should allow output file date path to be customized (e.g., "%Y/%m/%d/")
+* links between blog posts (something simple and concise)
