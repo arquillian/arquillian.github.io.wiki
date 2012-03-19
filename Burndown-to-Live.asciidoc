@@ -17,7 +17,6 @@ These are the outstanding tasks in order to go live with the site.
 * make sure homepage loads fast (consult yslow rules) - *Dan/Sarah, next action Sarah*
 * remove hard-coded uses of css reflection on features page - *Dan*
 * update or fill in descriptions in module github repositories - *Dan*
-* decide which module pages to enable for launch - *Dan/Aslak*
 * add links to guide authors - *Dan*
 ** guide author link should be jboss community or preferred url
 * use twitter bootstrap-like buttons for "learn to use" links on features page - *Dan*
