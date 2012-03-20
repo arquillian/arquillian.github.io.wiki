@@ -69,7 +69,9 @@ Every component has a reference to its modules and every module to its component
 
 Once all the information is captured into the data structures, they are dumped to yaml and written to the following cache location:
 
-_tmp/datacache/components.yml_
+...
+_tmp/datacache/components.yml
+...
 
 Pages are then generated for each module and fed into the page building engine.
 
@@ -105,7 +107,9 @@ We then wire everything together as best we can and provide helper methods to re
 
 When it's all said and done, we end up with a data structure of all the identities. This is converted to yaml and written to the following cache location:
 
-_tmp/datacache/identities.yml_
+....
+_tmp/datacache/identities.yml
+....
 
 The next time the website build occurs, it reads from this file rather than doing all the analysis again. This optimization speeds up development, and also makes it easy to inspect the data that was collected.
 
