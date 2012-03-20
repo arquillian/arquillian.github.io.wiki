@@ -8,7 +8,7 @@ This document describes the information architecture of the website. In particul
 
 It also documents areas where source information can be improved to be more friendly to automation.
 
-We'll start with the terminology at the foundation of the information architecture, components and modules.
+We'll start with the terminology that's central to the information architecture, components and modules.
 
 Component vs Module
 -------------------
