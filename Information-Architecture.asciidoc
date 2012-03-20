@@ -162,6 +162,8 @@ Issues pertaining to the internal Arquillian implementation :: arquillian-core
 
 WARNING: If this hint is removed, the component lead will not be listed on the website.
 
+This linkage is also how we resolve the URL to the component in JIRA to display on the module pages for that component.
+
 Release announcements
 ---------------------
 
