@@ -19,11 +19,11 @@ People often use component to describe a distinct part of a module. These terms 
 
 JIRA uses the term _component_ to categorizes issues within a project. The Arquillian team has adopted the convention to map components in JIRA to source repositories. Furthermore, the tag (e.g., release) in the source repository is mapped as a component version in JIRA. So, we'll reinforce this definition by adopting it for the website data structure.
 
-_repository == component_
+_component == repository_
 
 That leaves us with the term _module_ to refer to an individual artifact within a repository. Fortunately, there is precedence for this term as well. Maven refers to sub-projects as modules, which get listed in a module element in the parent pom. Once again, we'll reinforce this definition by adopting it for the website data structure.
 
-_artifact == module_
+_module == artifact_
 
 Sorting out these two terms gives us the ability to map the primary data for the website. We arrive at the following facts:
 
@@ -60,7 +60,7 @@ _component == repository or repository subtree_
 
 There's another very important consequence of this narrowing. Not all contributors on a project contribute to the Arquillian support. We want to make sure that when we count commits for Arquillian, we only look within the relevant portion of the repository. Otherwise, on a project like AS7, which hosts its own Arquillian adapters, the number of contributors to Arquillian would be highly inflated.
 
-The website build begins off by grabbing a list of repositories from the ohloh.net REST API. This list is subsidized by manual entries (until we can figure out how to discover it automatically). The following information is captured about a repository:
+The website build begins off by grabbing a list of repositories from the ohloh.net REST API. This list is subsidized by manual entries (until we can figure out how to discover them automatically). The following information is captured about a repository:
 
 * path
 * relative path (subtree)
