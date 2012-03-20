@@ -42,7 +42,7 @@ The primary source of information for a component (and thus its modules) is a so
 
 We will slightly refute the assumption that a component and a repository are equivalent. For components within Arquillian, that is likely to remain true. We don't control all repositories, however, and Arquillian support may (and often does) appear as a module within the source repository of another project. Therefore, we support looking for a component within a relative path of a repository. Therefore, the mapping is more accurately described as:
 
-_component == repository or subtree_
+_component == repository or repository subtree_
 
 There's another very important consequence of this narrowing. Not all contributors on a project contribute to the Arquillian support. We want to make sure that when we count commits for Arquillian, we only look within the relevant portion of the repository. Otherwise, on a project like AS7, which hosts its own Arquillian adapters, the number of contributors to Arquillian would be highly inflated.
 
