@@ -98,7 +98,9 @@ Once all the information is captured into the data structures, they are dumped t
 
 Pages are then generated for each module and fed into the page building engine.
 
-The next time the website build occurs, the data is read from the cache file rather than doing all the analysis again. This optimization speeds up development, and also makes it easy to inspect the data that was collected. _If you need to regenerate, delete this directory._
+The next time the website build occurs, the data is read from the cache file rather than doing all the analysis again. This optimization speeds up development, and also makes it easy to inspect the data that was collected.
+
+TIP: If you need to regenerate, delete the _tmp/datacache directory.
 
 The other key data set in the information architecture is the user identities.
 
@@ -110,7 +112,7 @@ In addition to the components and modules, the other important data that the web
 * Properly credit each contributor with the contribution made (code contribution, guide or blog author, component lead, etc)
 * Link to the contributor's online identity
 
-Giving credit is a core tenant of the Arquillian project and we want to do whatever we can to give ownership to the individuals and organizations that have contributed to Arquillian. Rather than decide how many contributions are meaningful, we let the activity speak for itself. That's why we also track any contribution we can, including website updates, translations and blog entries. It's all "source code".
+Giving credit is a core tenant of the Arquillian project and we want to do whatever we can to give ownership to the individuals and organizations that have contributed to Arquillian. Rather than decide how many contributions are meaningful, we let the activity speak for itself. That's why we also track any contribution we can, including website updates, translations and blog entries. It's *all* "source code".
 
 There are three pivot points for the identities:
 
@@ -132,7 +134,9 @@ When it's all said and done, we end up with a data structure of all the identiti
 
 '_tmp/datacache/identities.yml'
 
-The next time the website build occurs, it reads from this file rather than doing all the analysis again. This optimization speeds up development, and also makes it easy to inspect the data that was collected. _If you need to regenerate, delete this directory._
+The next time the website build occurs, it reads from this file rather than doing all the analysis again. This optimization speeds up development, and also makes it easy to inspect the data that was collected.
+
+TIP: If you need to regenerate, delete the _tmp/datacache directory.
 
 Issues and component leads
 --------------------------
