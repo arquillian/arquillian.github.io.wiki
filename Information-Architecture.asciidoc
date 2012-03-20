@@ -61,9 +61,17 @@ NOTE: We found using git to operate on the repositories locally is much, much mo
 
 The source code analyzers then take over and mine information out of the git repositories. The following information is gathered:
 
-* component: name, desc, group id, JIRA key, basepath
+* component: name, desc, type, group id, JIRA key, basepath
 * releases: version, sha hash, release date, released by, contributors, published artifacts, compile dep versions
 * modules: name, description, artifacts
+
+The component type is determined from the name of the repository as follows:
+
+* arquillian-core => platform
+* arquillian-container-* => container-adapter
+* arquillian-extension-* => extension
+* arquillian-testrunner-* => test-runner
+* arquillian-*-plugin => tool-plugin
 
 Every component has a reference to its modules and every module to its component. This association eases extensions and page templates to easily access the data they require. Where we find the data is not readily accessible enough, we'll mixin helper methods into the objects.
 
@@ -112,7 +120,13 @@ The next time the website build occurs, it reads from this file rather than doin
 Issues and component leads
 --------------------------
 
-Resolved issues for a version are retrieved using the JIRA REST API and some screen scraping (because the REST API is stingy). The resolved issues are indexed by the component release version in JIRA so that they can be looked up per release in the release announcement or module page.
+Resolved issues for a version are retrieved using the JIRA REST API and some screen scraping (because the REST API is stingy). The resolved issues are indexed by the component release version in JIRA so that they can be looked up per release in the release announcement or module page. The component release version uses the following convention:
+
+_last segment of repository path + _ + version_
+
+For example:
+
+_Arquillian Drone 1.0.0.CR3 => drone_1.0.0.CR3_
 
 In addition to issues, JIRA serves as the canonical source for module leads. Since assignment of issues is a daily activity, this data is necessarily correct. There's only one challenge: what is the id used to associate a JIRA component with a source repository (and hence a component in the data structure)? It turns out, there isn't one. Thus, we have to adopt the following convention:
 
