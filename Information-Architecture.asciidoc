@@ -133,7 +133,7 @@ We then wire everything together as best we can and provide helper methods to re
 
 TIP: The username should be used whenever an identity is needed, such as for a blog entry.
 
-When it's all said and done, we end up with a data structure of all the identities. This is converted to yaml and written to the following cache location:
+When it's all said and done, we end up with a data structure of all the identities. This data structure is converted to yaml and written to the following cache location:
 
 '_tmp/datacache/identities.yml'
 
