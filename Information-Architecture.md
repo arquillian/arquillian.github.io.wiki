@@ -71,7 +71,7 @@ Every component has a reference to its modules and every module to its component
 
 Once all the information is captured into the data structures, they are dumped to yaml and written to the following cache location:
 
-_tmp/datacache/components.yml
+_tmp/datacache/components.yml_
 
 Pages are then generated for each module and fed into the page building engine.
 
