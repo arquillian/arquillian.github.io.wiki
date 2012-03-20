@@ -65,7 +65,7 @@ The source code analyzers then take over and mine information out of the git rep
 * releases: version, sha hash, release date, released by, contributors, published artifacts, compile dep versions
 * modules: name, description, artifacts
 
-At the moment we are getting the published artifacts for a release by switching to the tag and running a partial Maven build to get the build plan. Since releases are permanent, we should think about making this available as a data service (or perhaps update a data file in the website repository when a new release occurs).
+NOTE: At the moment we are getting the published artifacts for a release by switching to the tag and running a partial Maven build to get the build plan. Since releases are permanent, and this operation is *expensive*, we should think about making this available as a data service (or perhaps update a data file in the website repository when a new release occurs).
 
 The component type is determined from the name of the repository as follows:
 
