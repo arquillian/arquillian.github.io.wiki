@@ -165,4 +165,9 @@ WARNING: If this hint is removed, the component lead will not be listed on the w
 Release announcements
 ---------------------
 
-The information collected by the repository and identity extensions can be used to generate a bulk of the release announcements. This generation is done in two steps. First, pages are generated for each release, integrating an optional release notes file for the release from the website source, if found. Those pages are then picked up by the posts extension and integrated into the blog along with the rest of the entries.
+The information collected by the repository and identity extensions can be used to generate a bulk of the release announcements. This generation is done in two steps:
+
+. Pages are generated for each release, integrating an optional release notes file for the release from the website source, if found.
+. Those pages are then picked up by the posts extension and integrated into the blog along with the rest of the entries.
+
+We only do releases for our own components (for now, any repository whose owner is arquillian).
