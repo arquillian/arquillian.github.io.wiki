@@ -76,9 +76,9 @@ NOTE: We found using git to operate on the repositories locally is much, much mo
 
 The source code analyzers then take over and mine information out of the git repositories. The following information is gathered:
 
-* component: name, desc, type, group id, JIRA key, basepath
-* releases: version, sha hash, release date, released by, contributors, published artifacts, compile dep versions
-* modules: name, description, artifacts
+* component: name, desc, type, group id, JIRA key, basepath, etc.
+** releases: version, sha hash, release date, released by, contributors, published artifacts, compile dep versions, etc.
+* modules: name, description, artifacts, etc.
 
 NOTE: At the moment we are getting the published artifacts for a release by switching to the tag and running a partial Maven build to get the build plan. Since releases are permanent, and this operation is *expensive*, we should think about making this available as a data service (or perhaps update a data file in the website repository when a new release occurs).
 
