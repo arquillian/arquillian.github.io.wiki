@@ -125,8 +125,9 @@ Unfortunately, the hard work of linking these identities is up to us :) We've se
 . when analyzing the repositories, collect every unique commit email addresses and a reference commit sha
 . use the commit sha to make a REST API call to get the associated github login (assumes the repo is on github)
 . use the github login to make a REST API call to get all public identity info from github
-. use the gravatar id provided by github to get avatar and to spider out to any reachable identity
+. use the gravatar id provided by github to get the person's avatar and grab any reachable identity
 . use name or github login to make a REST API to the JBoss Community Confluence instance to get the jboss username (fuzzy match)
+** the jboss username is later used to link the identities of component leads
 
 We then wire everything together as best we can and provide helper methods to retrieve identities. The goal is that any reference on the website to a user links consistently to their profile (on the website or otherwise). The username should be used whenever an identity is needed, such as for a blog entry.
 
