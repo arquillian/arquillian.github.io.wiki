@@ -122,7 +122,7 @@ There are three pivot points for the identities:
 
 Unfortunately, the hard work of linking these identities is up to us :) We've setup a chain of identity collectors and crawlers. Here's how we are currently linking the identities together:
 
-. collect every unique commit email addresses and one reference commit sha
+. when analyzing the repositories, collect every unique commit email addresses and a reference commit sha
 . use the commit sha to make a REST API call to get the associated github login (assumes the repo is on github)
 . use the github login to make a REST API call to get all public identity info from github
 . use the gravatar id provided by github to get avatar and to spider out to any reachable identity
