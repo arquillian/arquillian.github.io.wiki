@@ -3,8 +3,7 @@ This document describes the information architecture of the website. In particul
 * terminology
 * data structure, retrieval and storage
 * information linkages
-* infrastructure conventions
-* source code conventions
+* infrastructure and source code conventions
 * site structure
 
 It also documents areas where source information can be improved to be more friendly to automation.
