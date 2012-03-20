@@ -144,7 +144,7 @@ TIP: If you need to regenerate, delete the _tmp/datacache directory.
 Issues and component leads
 --------------------------
 
-Resolved issues for a version are retrieved using the JIRA REST API and some screen scraping (because the REST API is stingy). The resolved issues are indexed by the component release version in JIRA so that they can be looked up per release in the release announcement or module page. The component release version uses the following convention:
+Resolved issues for a version are retrieved using the JIRA REST API and some screen scraping (because the REST API is stingy). The resolved issues are indexed by the component release version from JIRA so that they can be looked up per release in the release announcement or module page. The component release version uses the following convention:
 
 _last segment of repository path + _ + version_
 
