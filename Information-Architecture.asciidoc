@@ -52,7 +52,6 @@ The website build begins off by grabbing a list of repositories from the ohloh.n
 * desc
 * owner
 * host
-* type (always git for now)
 * http url
 * clone url
 
@@ -63,7 +62,7 @@ NOTE: We found using git to operate on the repositories locally is much, much mo
 The source code analyzers then take over and mine information out of the git repositories. The following information is gathered:
 
 * component: name, desc, group id, JIRA key, basepath
-* releases: version, sha hash, release date, released by, contributors, published artifacts, compile dependency versions
+* releases: version, sha hash, release date, released by, contributors, published artifacts, compile dep versions
 * modules: name, description, artifacts
 
 Every component has a reference to its modules and every module to its component. This association eases extensions and page templates to easily access the data they require. Where we find the data is not readily accessible enough, we'll mixin helper methods into the objects.
@@ -96,11 +95,11 @@ There are three pivot points for the identities:
 
 Unfortunately, the hard work of linking these identities is up to us :) We've setup a chain of identity collectors and crawlers. Here's how we are currently linking the identities together:
 
-* collect every unique commit email addresses and one reference commit sha
-* use the commit sha to make a REST API call to get the associated github login (assumes the repo is on github)
-* use the github login to make a REST API call to get all public identity info from github
-* use the gravatar id provided by github to get avatar and to spider out to any reachable identity
-* iterate over name, github login, etc to make a REST API to the JBoss Community Confluence instance to get the jboss username (fuzzy match)
+. collect every unique commit email addresses and one reference commit sha
+. use the commit sha to make a REST API call to get the associated github login (assumes the repo is on github)
+. use the github login to make a REST API call to get all public identity info from github
+. use the gravatar id provided by github to get avatar and to spider out to any reachable identity
+. use name or github login to make a REST API to the JBoss Community Confluence instance to get the jboss username (fuzzy match)
 
 We then wire everything together as best we can and provide helper methods to retrieve identities. The goal is that any reference on the website to a user links consistently to their profile (on the website or otherwise). The username should be used whenever an identity is needed, such as for a blog entry.
 
