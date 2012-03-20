@@ -34,6 +34,21 @@ Sorting out these two terms gives us the ability to map the primary data for the
 
 With those facts in place, we can turn to where information about the components is retrieved.
 
+Information sources
+-------------------
+
+Information is pulled from three main sources:
+
+* Cloned git repositories
+* REST APIs
+* Screen scrapping (when the bastards won't give us a proper API)
+
+The repositories are explained in the next section. The REST API and screen scrapping requests are performed by the Ruby RestClient. The result are transparently cached in the following directory:
+
+'_tmp/restcache'
+
+Some of the calls have an expires timeout, though most of the data we are pulling is relatively static.
+
 Repositories
 ------------
 
