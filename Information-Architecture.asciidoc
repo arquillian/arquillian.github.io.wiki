@@ -152,9 +152,9 @@ For example:
 
 _Arquillian Drone 1.0.0.CR3 => drone_1.0.0.CR3_
 
-In addition to issues, JIRA serves as the canonical source for module leads. Since assignment of issues is a daily activity, this data is necessarily correct. There's only one challenge: what is the id used to associate a JIRA component with a source repository (and hence a component in the data structure)? It turns out, there isn't one. Thus, we have to adopt the following convention:
+In addition to issues, JIRA serves as the canonical source for module leads. Since assignment of issues is a daily activity, this data is necessarily correct. There's only one challenge: what is the id used to associate a JIRA component with a source repository (and hence a component in the data structure)? It turns out, there isn't one. Thus, we have to adopt the following convention.
 
-The source repository is stored at the end of the description field of the JIRA component, offset by two colons followed by a space. Here's an example:
+The source repository path is stored at the end of the description field of the JIRA component, offset by two colons followed by a space. Here's an example:
 
 ....
 Issues pertaining to the internal Arquillian implementation :: arquillian-core
