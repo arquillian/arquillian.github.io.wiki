@@ -2,7 +2,8 @@ This page tracks the outstanding work and ideas for the website, ranging from fi
 
 ## TODO - General
 
-* upgrade to jQuery 1.7.1 (breaks things when I tried it)
+* upgrade to jQuery 1.7.1 (carousel needs to be upgraded for it to work)
+* RedCloth still having problems w/ translations out of the box?
 * add ohloh "I use this" badge: %script{:type=>'text/javascript', :src=>'http://www.ohloh.net/p/480465/widgets/project_users.js'}
 * Marvel font does not have certain characters used in the Polish character set (ą ę ć ż ź ł ń ś)
 * support translated bookend content for guides (share the knowledge section, toc header)
