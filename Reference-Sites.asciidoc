@@ -1,6 +1,6 @@
 Below is a list of sites to reference for ideas and inspiration.
 
-== Design & Layout
+== Design & Layout Ideas
 
 * http://twitter.github.com/bootstrap/[Twitter Bootstrap]
 * http://fortawesome.github.com/Font-Awesome/[Font Awesome] (more bootstrap love, scalable glyphs)
@@ -14,7 +14,7 @@ Below is a list of sites to reference for ideas and inspiration.
 * play.google.com/about/features (use layout for features once we get good images)
 * opalang.org
 
-== Guides
+== Guide examples
 
 * http://docs.sqlalchemy.org/en/latest/orm/tutorial.html[SQL Alchemy Tutorial] (Sphinx)
 * http://guides.rubyonrails.org[Rails Guides] (Textile)
@@ -27,3 +27,8 @@ Below is a list of sites to reference for ideas and inspiration.
 == Breadcrumbs
 
 * https://apps.ubuntu.com/cat/department/oneiric/18/ (similar to Twitter Bootstrap button groups)
+
+== Design library
+
+* http://www.texturelovers.com[Texture Lovers]
+* http://lostandtaken.com[Free textures blog]
