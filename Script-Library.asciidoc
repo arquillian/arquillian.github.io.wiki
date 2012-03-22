@@ -2,3 +2,4 @@ This page is a library of scripts that we've discovered that we either use on th
 
 * http://blossom.github.com/contributors[GitHub Contributors, JavaScript]
 * https://github.com/markdotto/github-buttons[GitHub buttons, JavaScript]
+* https://github.com/github/hubot-scripts[Hubot scripts, CoffeeScript]
