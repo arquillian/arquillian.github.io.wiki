@@ -27,3 +27,5 @@ TIP: This can be accomplished by using the Object#extend(module), where Module h
 * links between blog posts (something simple and concise)
 * adapt tag cloud to compass tag-cloud mixin (uses xxs, xs, s, m, l, xl, xxl)
 * # of entries per tag in tag model
+* atom feed should include url of author, if available
+* atom feed should accept tags to filter
