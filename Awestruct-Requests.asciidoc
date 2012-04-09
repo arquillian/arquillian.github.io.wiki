@@ -24,7 +24,8 @@ TIP: This can be accomplished by using the Object#extend(module), where Module h
 * notifier should use -h int:transient:1 and urgency critical; only need to be notified of *first* error
 * add ext.helper(@helpers) if ext.respond_to?('helper') to pipeline.rb
 * posts extension should allow output file date path to be customized (e.g., "%Y/%m/%d/")
-* links between blog posts (something simple and concise)
+* post page should have property "current_post_index" for index in posts array
+* something is wrong that we can't pass metadata upwards to layouts
 * adapt tag cloud to compass tag-cloud mixin (uses xxs, xs, s, m, l, xl, xxl)
 * # of entries per tag in tag model
 * atom feed should include url of author, if available
