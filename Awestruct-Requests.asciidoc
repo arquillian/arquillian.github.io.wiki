@@ -31,3 +31,5 @@ TIP: This can be accomplished by using the Object#extend(module), where Module h
 * partial extension should set reference to parent page as "parent"
 * atom feed should include url of author, if available
 * atom feed should accept tags to filter
+* atom feed posting items up to 24hrs in the past based on updated date
+* option to not generate all tags and blog pages when in development, or even filtering blogs by a threshold date
