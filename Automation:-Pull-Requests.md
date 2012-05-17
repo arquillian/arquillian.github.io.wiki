@@ -41,6 +41,10 @@ On PullRequest
 * if pullrequest is from a forked *master* branch (upstream branch == fork branch?)
     * Ike could respond with information about topic branches and how to recover from squashed upstream master
 
+* Transision associated JIRA issue to "Link Pull Request"
+
+* Resolve associated JIRA issue on merge
+
 * if pullrequest commit messages does not contain a jira issue
     * Ike could respond with a note that a jira is 'required' pr commit
 
