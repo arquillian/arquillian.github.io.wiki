@@ -2,7 +2,7 @@ These are the outstanding tasks in order to go live with the site.
 
 == Tasks
 
-* [line-through]#finish styles for guides in design branch - *Sarah*#
+* finish styles for guides in design branch - *Sarah* [yellow] #DONE#
 * L&F of module pages (versions & version matrix, contributor grid) (partially done) - *Dan/Sarah*
 ** show GAV stanza on module pages
 ** download & maven coordinates (perhaps on module pages)
