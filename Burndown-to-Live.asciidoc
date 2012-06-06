@@ -1,4 +1,4 @@
-_*6/6/2012 - Reviewed list and transferred outstanding items to the appropriate issue trac. Document can now be archived.*_
+*6/6/2012 - Reviewed list and transferred outstanding items to the appropriate issue trac. Document can now be archived.*
 
 These are the outstanding tasks in order to go live with the site.
 
