@@ -1,40 +1,41 @@
+6/6/2012 - Reviewed list and transferred outstanding items to the appropriate issue trac. Document can now be archived.
+
 These are the outstanding tasks in order to go live with the site.
 
 == Tasks
 
-* finish styles for guides in design branch - *Sarah* *DONE*
-* L&F of module pages (versions & version matrix, contributor grid) (partially done) - *Dan/Sarah*
-** show GAV stanza on module pages
-** download & maven coordinates (perhaps on module pages)
-** add "Release Date" as part of "Latest Release" on module page
-* merge design branch into develop branch - *Dan/Sarah*
-* make icon for forge command (console frame w/ forge logo) - *Sarah*
-* redo the screenshots on community page to bake reflection into image - *Sarah*
-* make contributor list easier to find, decide where it goes - *Sarah*
-* get in touch, stay informed (twitter, google+ and forums) in footer - *Sarah*
-** add share buttons in footer (twitter, google+, etc)
-* check links on the feature tour page to make sure they are spot on - *Dan/Sarah, next action Dan*
-* make sure homepage loads fast (consult yslow rules) - *Dan/Sarah, next action Sarah*
-* remove hard-coded uses of css reflection on features page - *Dan*
-* update or fill in descriptions in module github repositories - *Dan*
-* add links to guide authors - *Dan*
-** guide author link should be jboss community or preferred url
-* use twitter bootstrap-like buttons for "learn to use" links on features page - *Dan*
-* screenshots on community page should be links to what they are a picture of - *Dan*
+* finish styles for guides in design branch - Sarah *DONE*
+* L&F of module pages (versions & version matrix, contributor grid) (partially done) - Dan/Sarah *transferred to issue trac*
+** show GAV stanza on module pages *transferred to issue trac*
+** download & maven coordinates (perhaps on module pages) *transferred to issue trac*
+** add "Release Date" as part of "Latest Release" on module page *transferred to issue trac*
+* merge design branch into develop branch - Dan/Sarah *DONE*
+* make icon for forge command (console frame w/ forge logo) - Sarah *transferred to artwork issue trac*
+* redo the screenshots on community page to bake reflection into image - Sarah *transferred to artwork issue trac*
+* make contributor list easier to find, decide where it goes - Sarah *transferred to issue trac*
+* get in touch, stay informed (twitter, google+ and forums) in footer - Sarah *DONE*
+** add share buttons in footer (twitter, google+, etc) *DONE*
+* check links on the feature tour page to make sure they are spot on - Dan/Sarah *DONE*
+* make sure homepage loads fast (consult yslow rules) - Dan/Sarah, next action Sarah *Not sure if all or only part of this was done so I am transferring it to the issue trac to review*
+* remove hard-coded uses of css reflection on features page - Dan *transferred to issue trac*
+* update or fill in descriptions in module github repositories - Dan *need to review each module and create issues for any outstanding descriptions*
+* add links to guide authors - Dan *DONE, but I'd like them styled differently so it is more obvious they are a link*
+** guide author link should be jboss community or preferred url *DONE*
+* use twitter bootstrap-like buttons for "learn to use" links on features page - Dan *DONE*
+* screenshots on community page should be links to what they are a picture of - Dan *transferred to issue trac*
 
 == Content
 
-* Home
+* Home *DONE*
 ** mention "open source" in tagline?
 ** Arquillian: a revolutionary open source Java testing platform
 * Blog
-** blog for 1.0 release - *Dan/Aslak*
-** blog for RockStar award - *Dan*
-** finish porting blogs from community.jboss.org - *Dan*
-*** include: https://community.jboss.org/people/aslak/blog/2012/01/25/arquillian-fall-tour
+** blog for 1.0 release - Dan/Aslak *DONE*
+** blog for RockStar award - Dan *Check with Dan*
+** finish porting blogs from community.jboss.org - Dan *Check with Dan*
+*** include: https://community.jboss.org/people/aslak/blog/2012/01/25/arquillian-fall-tour *Check with Dan*
 * General
-** fill in page descriptions so that the pages show properly in search and Google+
-*** check info pages
-*** blog home and entries
+** fill in page descriptions so that the pages show properly in search and Google+ *transferred to issue trac*
+*** check info pages *this and the next two items are so generic I don't know what they refer too*
+*** blog home and entries 
 *** module pages
-
